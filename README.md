@@ -1,2 +1,0 @@
-# FlutterDriverJeatekPrivacyPolicy
-FlutterDriverJeatekPrivacyPolicy
